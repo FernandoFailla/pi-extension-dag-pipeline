@@ -1,0 +1,15 @@
+{
+  "name": "pi-extension-dag-pipeline",
+  "version": "1.0.0",
+  "description": "A visual DAG pipeline builder extension for pi-coding-agent",
+  "type": "module",
+  "main": "index.ts",
+  "author": "Fernando Failla",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1"
+  }
+}
